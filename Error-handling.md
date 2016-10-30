@@ -15,6 +15,7 @@ A quick note about error handling.
 ```
 
 **Define the error**
+
 Add error definition in the `ERRORS` object contained in `app/+models/application-error.ts`
 
 ```typescript
